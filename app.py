@@ -10,7 +10,7 @@ import io
 
 # Configuração da página do Streamlit
 st.set_page_config(
-    page_title="NutriScan AI - Analisador Nutricional",
+    page_title="Analisador de Refeições com IA",
     page_icon="🥗",
     layout="wide",
     initial_sidebar_state="collapsed"
